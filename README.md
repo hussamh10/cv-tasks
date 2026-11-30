@@ -2,7 +2,7 @@
 
 ## Learn first
 
-3Blue1Brown, [Neural Networks](https://www.3blue1brown.com/topics/neural-networks), chapters 1 to 4 (about one hour).
+PyTorch, [Learn the Basics](https://pytorch.org/tutorials/beginner/basics/intro.html). Run every cell yourself (about one hour).
 
 Read after task 1:
 
@@ -21,15 +21,18 @@ Read after task 1:
 
 `task2-hidden-ball/`
 
-    python simulate.py --seed 0
-    python score.py answer_0.npz truth_0.npz
+    python prepare.py --match J03WMX
+    python score.py answer_J03WMX.npz truth_J03WMX.npz
 
-A toy match: 10 players, a ball that is dribbled and passed. You get the player positions and a ball detector that is often missing and sometimes wrong. For every frame, give the ball position and the team in possession.
+A real Bundesliga match: 1. FC Köln vs FC Bayern München, from the DFL open dataset. You get every player's position in every frame and a ball detector that is missing on about half the frames and sometimes wrong. For every frame, give the ball position and who has the ball: home, away, or out of play.
 
 Before you write code, answer in writing:
 
-1. The ball is hidden for 2 seconds and reappears near another player. What happened in between?
-2. One frame has a detection 30 m from the frames around it. Do you trust it?
-3. The ball rolls past an opponent. Does possession change?
+1. The ball is missing for 2 seconds and reappears near another player. What happened in between?
+2. The ball is missing for 20 seconds. Is it out of play? How else could you tell?
+3. One frame has a detection 30 m from the frames around it. Do you trust it?
+4. The ball rolls past an opponent. Does possession change?
 
 You may use any tool to write the code. The answers to these questions must be yours.
+
+Develop on J03WMX. Test on another match: J03WN1, J03WOH, J03WOY, J03WPY, J03WQQ, or J03WR9.
