@@ -9,10 +9,10 @@ S = 128  # image size
 def make_image(rng, boots=False, blur=False, hide=False, shift=False, grass=(0.2, 0.5, 0.2)):
     """Return image (3, S, S) in [0, 1], the true ball (x, y), and the label (x, y).
 
-    Green noise with one white dot. Each flag adds one difficulty:
-      boots  white patches the size of the ball
+    Green noise with one white dot and three dark players. Each flag adds one difficulty:
+      boots  white spots that look like the ball
       blur   the ball smeared along a random direction
-      hide   a dark player drawn over the ball
+      hide   one of the players stands on the ball
       shift  the label moved 10 to 15 px away from the true ball
       grass  the grass colour
     """
