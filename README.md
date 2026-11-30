@@ -1,5 +1,15 @@
 # cv-tasks
 
+## Learn first
+
+1. Karpathy, [building micrograd](https://karpathy.ai/zero-to-hero.html). Type the code yourself as you watch.
+2. Optional: 3Blue1Brown, [Neural Networks](https://www.3blue1brown.com/topics/neural-networks), chapters 1 and 2.
+
+Read after task 1:
+
+- Karpathy, [A Recipe for Training Neural Networks](https://karpathy.github.io/2019/04/25/recipe/).
+- [TrackNet](https://arxiv.org/abs/1907.03698), sections 1 to 3: a real ball detector.
+
 ## Task 1: ball detector
 
 `task1-ball-detector/starter.py`
