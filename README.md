@@ -2,7 +2,16 @@
 
 ## Learn first
 
-PyTorch, [Learn the Basics](https://pytorch.org/tutorials/beginner/basics/intro.html). Run every cell yourself (about one hour).
+No code. Do these in the browser, in order. Write one sentence for each question.
+
+1. [Teachable Machine](https://teachablemachine.withgoogle.com/train/image). Make two classes: photos of a ball, and photos without a ball. Train it. Then show it a white cup.
+   What did it learn?
+2. [TensorFlow Playground](https://playground.tensorflow.org/). Pick the spiral data and press play. Then set the learning rate to 10. Then remove all hidden layers.
+   What changed each time?
+3. [CNN Explainer](https://poloclub.github.io/cnn-explainer/). Click a filter in the first layer.
+   Which part of the image does it light up?
+
+Then, before task 1: PyTorch, [Learn the Basics](https://pytorch.org/tutorials/beginner/basics/intro.html). Run every cell yourself.
 
 Read after task 1:
 
