@@ -2,8 +2,7 @@
 
 ## Learn first
 
-1. Karpathy, [building micrograd](https://karpathy.ai/zero-to-hero.html). Type the code yourself as you watch.
-2. Optional: 3Blue1Brown, [Neural Networks](https://www.3blue1brown.com/topics/neural-networks), chapters 1 and 2.
+3Blue1Brown, [Neural Networks](https://www.3blue1brown.com/topics/neural-networks), chapters 1 to 4 (about one hour).
 
 Read after task 1:
 
